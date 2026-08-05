@@ -13,11 +13,31 @@ The extensions can be implemented as one or more of the following:
 ### Supported GCC attributes
 In extended language mode, which can be activated with `#pragma language=extended`, the IAR C/C++ Compiler automatically supports a selection of GCC-style attributes using the `__attribute__((attribute-list))` syntax, significantly reducing migration efforts.
 
-- [Supported GCC attributes](https://docs.iar.com/ewarm/10.1x/en/iar-c-c---development/extended-keywords/supported-gcc-attributes.html) in IAR C/C++ Compiler for Arm v10.1x.x.
-- [Supported GCC attributes](https://docs.iar.com/ewriscv/3.4x/en/iar-c-c---development/extended-keywords/supported-gcc-attributes.html) in IAR C/C++ Compiler for RISC-V v3.4x.x.
+- [Supported GCC attributes][gcc-attrib-arm] in IAR C/C++ Compiler for Arm v10.1x.x.
+- [Supported GCC attributes][gcc-attrib-rh850] in IAR C/C++ Compiler for Renesas RH850 v3.2x.x.
+- [Supported GCC attributes][gcc-attrib-riscv] in IAR C/C++ Compiler for RISC-V v3.4x.x.
+- [Supported GCC attributes][gcc-attrib-rl78] in IAR C/C++ Compiler for Renesas RL78 v5.2x.x.
+- [Supported GCC attributes][gcc-attrib-rx] in IAR C/C++ Compiler for Renesas RX v5.2x.x.
+
+<!-- links -->
+[gcc-attrib-arm]: https://docs.iar.com/ewarm/10.1x/en/iar-c-c---development/extended-keywords/supported-gcc-attributes.html
+[gcc-attrib-rh850]: https://docs.iar.com/ewrh850/3.2x/en/iar-c-c---development/extended-keywords/supported-gcc-attributes.html
+[gcc-attrib-riscv]: https://docs.iar.com/ewriscv/3.4x/en/iar-c-c---development/extended-keywords/supported-gcc-attributes.html
+[gcc-attrib-rl78]: https://docs.iar.com/ewrl78/5.2x/en/iar-c-c---development/extended-keywords/supported-gcc-attributes.html
+[gcc-attrib-rx]: https://docs.iar.com/ewrx/5.2x/en/iar-c-c---development/extended-keywords/supported-gcc-attributes.html
 
 
 ### Summary of IAR Extended Keywords
 
-- [Summary of extended keywords](https://docs.iar.com/ewarm/10.1x/en/iar-c-c---development/extended-keywords/summary-of-extended-keywords.html) in IAR C/C++ Compiler for Arm v10.1x.x.
-- [Summary of extended keywords](https://docs.iar.com/ewriscv/3.4x/en/iar-c-c---development/extended-keywords/summary-of-extended-keywords.html) in IAR C/C++ Compiler for RISC-V v3.4x.x.
+- [Summary of extended keywords][iar-extended-kw-arm] in IAR C/C++ Compiler for Arm v10.1x.x.
+- [Summary of extended keywords][iar-extended-kw-rh850] in IAR C/C++ Compiler for Renesas RH850 v3.2x.x.
+- [Summary of extended keywords][iar-extended-kw-riscv] in IAR C/C++ Compiler for RISC-V v3.4x.x.
+- [Summary of extended keywords][iar-extended-kw-rl78] in IAR C/C++ Compiler for Renesas RL78 v5.2x.x.
+- [Summary of extended keywords][iar-extended-kw-rx] in IAR C/C++ Compiler for Renesas RX v5.2x.x.
+
+<!-- links -->
+[iar-extended-kw-arm]: https://docs.iar.com/ewarm/10.1x/en/iar-c-c---development/extended-keywords/summary-of-extended-keywords.html
+[iar-extended-kw-rh850]: https://docs.iar.com/ewrh850/3.2x/en/iar-c-c---development/extended-keywords/summary-of-extended-keywords.html
+[iar-extended-kw-riscv]: https://docs.iar.com/ewriscv/3.4x/en/iar-c-c---development/extended-keywords/summary-of-extended-keywords.html
+[iar-extended-kw-rl78]: https://docs.iar.com/ewrl78/5.2x/en/iar-c-c---development/extended-keywords/summary-of-extended-keywords.html
+[iar-extended-kw-rx]: https://docs.iar.com/ewrx/5.2x/en/iar-c-c---development/extended-keywords/summary-of-extended-keywords.html
