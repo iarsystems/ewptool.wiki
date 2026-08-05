@@ -17,4 +17,4 @@ This section provides additional articles that might be useful for when migratin
 - [Migrating from LD to IAR ILINK](Migrating-from-LD-to-IAR-ILINK)
 
 ## Additional information
-For more information, refer to the __User Guides__ found at the [IAR Support Page](https://www.iar.com/knowledge/support). If you have the product already installed on your workstation, its __User Guides__ are found in the IDE's main menu: `Help` → `Information Center` → `User guides`.
+For more information, refer to the [IAR User Guides](https://docs.iar.com/).
