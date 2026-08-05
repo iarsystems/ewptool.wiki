@@ -12,37 +12,5 @@ The extensions can be implemented as one or more of the following:
 ### Supported GCC attributes
 In extended language mode, which can be activated with `#pragma language=extended`, the IAR C/C++ Compiler automatically supports a selection of GCC-style attributes using the `__attribute__((attribute-list))` syntax, significantly reducing migration efforts.
 
-The following attributes are supported in part or in whole:
-| GCC-style attribute | Comments |
-| - | - |
-| `alias` |
-| `aligned` |
-| `always_inline` |
-| `cmse_nonsecure_call` | (*Arm-specific)
-| `cmse_nonsecure_entry` | (*Arm-specific)
-| `const` |
-| `constructor` |
-| `deprecated` |
-| `format` |
-| `naked` | (*Arm only)
-| `noinline` |
-| `noreturn` |
-| `packed` |
-| `pcs` |  for IAR _type attributes_ used on functions
-| `pure` |
-| `section` |
-| `target` | for IAR _object attributes_ used on functions
-| `unused` |
-| `used` |
-| `volatile` |
-| `warn_unused_result` |
-| `weak` |
-
->[!NOTE]
->The table above applies to
->| Product | Version |
->| -       | -        |
->| [IAR Embedded Workbench for Arm](https://iar.com/ewarm) | 9.40.1
->| [IAR Embedded Workbench for RISC-V](https://iar.com/ewriscv) | 3.20.1
-
-The IAR C/C++ Compiler provides a large number of language extensions, allowing generation of powerful and highly targeted code. For more information refer to the "IAR C/C++ Development Guide" shipped with your product or, online, via your product's official page.
+- [Supported GCC attributes](https://docs.iar.com/ewarm/10.1x/en/iar-c-c---development/extended-keywords/supported-gcc-attributes.html) in IAR C/C++ Compiler for Arm v10.1x.x.
+- [Supported GCC attributes](https://docs.iar.com/ewriscv/3.4x/en/iar-c-c---development/extended-keywords/supported-gcc-attributes.html) in IAR C/C++ Compiler for RISC-V v3.4x.x.
