@@ -2,9 +2,9 @@ There is no international ISO standard for linker configuration files. This give
 
 When you first [select a target](Target-device-selection) in IAR Embedded Workbench, you are selecting a default linker configuration for the selected device.
 
-However, there are situations where a custom linker configuration might be required. The IAR ILINK Configuration syntax is simple and intuitive once you get acquainted to it.
+However, there are situations where a custom linker configuration might be required. The IAR ILINK Configuration syntax is simple and intuitive once you get acquainted to it. See [The linker configuration file](https://docs.iar.com/ewarm/10.1x/en/iar-c-c---development/the-linker-configuration-file.html).
 
-Below you will find some examples showing fragments with the most important differences between linker configurations for the GNU Linker (`ld`) and for the IAR ILINK Linker.
+Below you will find examples showing fragments of linker configuration files outlining some of the most important differences between the GNU Linker (`ld`) configurations and their IAR ILINK Linker counterparts.
 
 ## Application entry point
 
