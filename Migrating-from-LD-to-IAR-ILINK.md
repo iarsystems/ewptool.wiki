@@ -4,7 +4,7 @@ When you first [select a target](Target-device-selection) in IAR Embedded Workbe
 
 However, there are situations where a custom linker configuration might be required. The IAR ILINK Configuration syntax is simple and intuitive once you get acquainted to it. See [The linker configuration file (Arm)](https://docs.iar.com/ewarm/10.1x/en/iar-c-c---development/the-linker-configuration-file.html).
 
-Below you will find examples showing fragments of linker configuration files outlining some of the most important differences between the GNU Linker (`ld`) configurations and their IAR ILINK Linker counterparts.
+Below you will find examples showing fragments of linker configuration files outlining some of the most important differences between the GNU Linker (`ld`) configurations and their IAR ILINK Linker (`ilink<target>`) counterparts.
 
 ## Application entry point
 
