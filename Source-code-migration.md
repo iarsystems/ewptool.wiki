@@ -15,6 +15,7 @@ This section provides additional articles that might be useful for when migratin
 - [Compiler internal symbols](Compiler-internal-symbols)
 - [Interrupt handling](Interrupt-handling)
 - [Migrating from LD to IAR ILINK](Migrating-from-LD-to-IAR-ILINK)
+- [Compiler warning differences](Compiler-warning-differences)
 
 ## Additional information
 For more information, refer to the [IAR User Guides](https://docs.iar.com/).
