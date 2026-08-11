@@ -168,12 +168,9 @@ int main(void) {
 ```
 
 ### `-Wundef`
-Warns if an **undefined identifier** is used in an `#if` or `#elif` preprocessor directive. Neither the IAR Compiler nor IAR C-STAT will warn you about this. A proposed workaround to get a warning at compile time is to implement the corresponding `#warning` directive:
+Warns if an **undefined identifier** is used in an `#if` or `#elif` preprocessor directive. The IAR Compiler generates a remark when building with the `--remarks` option:
 ```c
-#if !defined(UNDEFINED_MACRO)
-#warning UNDEFINED_MACRO not defined.
-#endif
-#if UNDEFINED_MACRO
+#if UNDEFINED_MACRO // Remark[Pe193]: zero used for undefined preprocessing identifier "UNDEFINED_MACRO"
     int x = 1;
 #else
     int x = 0;
