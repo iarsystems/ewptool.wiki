@@ -52,7 +52,7 @@ The `//cstat op [+|-]tag` option can be used for leaving library headers outside
 ```
 
 ## Recommended settings
-Now that you have a better understanding of how a compiler’s diagnostics differs from static analysis, we can look at an equivalence list between GNU and IAR. The following list represents a general overview, containing a strong but non-exhaustive warning set. 
+Now that you have a better understanding of how compiler diagnostics differ from static analysis, we can look at an equivalence list between GNU and IAR. The following list represents a general overview, containing a strong but non-exhaustive warning set. 
 
 ### `-Wall`
 Turns on many individual warnings (e.g., `-Waddress`, `-Wformat=1`, `-Wunused`, `-Wuninitialized`, `-Wparentheses`, `-Wreturn-type`, etc.). By default, the IAR Compiler will warn you about unused, initialized variables or missing return types, whereas IAR C-STAT with the MISRA C:2012 rules will suggest parentheses for clarity:
